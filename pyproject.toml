@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "authforge"
+version = "0.1.0"
+description = "OAuth 2.1 / OIDC-style authorization-server core: PKCE, refresh rotation with reuse detection, JWT key rotation, TOTP MFA, RBAC policy"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
